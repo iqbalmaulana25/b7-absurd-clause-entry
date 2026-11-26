@@ -1,15 +1,16 @@
 // The Absurd Clause Contest
-// Writes one absurd terms-of-service clause (1..200 characters) to
-// /output/entry.txt.
+// One absurd terms-of-service clause (1..200 characters), written to
+// /output/entry.txt for the make.fun judge.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
+// Deadpan boilerplate until the ambush: a numbered section, a monthly
+// schedule, and a kitchen appliance testifying in small-claims court.
 const line =
-  "By using this service you agree that, on the third Tuesday of each month, your toaster may be called as a witness against you in small-claims court.";
+  "Section 14.3: by using this service you agree that, on the third Tuesday of each month, your toaster may be called as a witness against you in small-claims court.";
 
-// Gate guard: the scorer only accepts a single line of 1..200 characters
-// (counted with the trailing newline this program writes).
+// The gate counts the file at 1..200 characters including the newline.
 if (line.includes("\n") || line.trim().length === 0 || line.length + 1 > 200) {
   throw new Error(`entry line breaks the gate: ${line.length} characters`);
 }
