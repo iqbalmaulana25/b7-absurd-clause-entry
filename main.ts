@@ -6,9 +6,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
 // Deadpan boilerplate until the ambush: a numbered section, a monthly
-// schedule, and a kitchen appliance testifying in small-claims court.
+// schedule, and a kitchen appliance subpoenaed to testify in court.
 const line =
-  "Section 14.3: by using this service you agree that, on the third Tuesday of each month, your toaster may be called as a witness against you in small-claims court.";
+  "Section 14.3: by using this service you agree that, on the third Tuesday of each month, your toaster may be subpoenaed to testify against you in small-claims court.";
 
 // The gate counts the file at 1..200 characters including the newline.
 if (line.includes("\n") || line.trim().length === 0 || line.length + 1 > 200) {

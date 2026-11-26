@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> Section 14.3: by using this service you agree that, on the third Tuesday of each month, your toaster may be called as a witness against you in small-claims court.
+> Section 14.3: by using this service you agree that, on the third Tuesday of each month, your toaster may be subpoenaed to testify against you in small-claims court.
